@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# TensorFlow
+*.ckpt
+*.h5
+*.pb
+saved_model/
+
+# Project Specific (Large Data)
+data/
+my_data/
+test_data/
+processed_data.npz
+manual_data/
+
+# User specific or previous folders found nearby if copied inside
+archive/
+archive 1/
+face tracker emotion/
+
+# IDEs
+.vscode/
+.idea/
